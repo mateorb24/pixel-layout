@@ -1,0 +1,24 @@
+:root{
+
+  --tone-sidebar: #c7b5ac;   
+  --tone-main:     #f2ece7;   
+  --tone-panel:    #e5ddd6;   
+  --tone-white:    #ffffff;
+
+  --radius-lg: 10px;
+  --radius-md: 8px;
+  --shadow-soft: 0 2px 0 rgba(0,0,0,.08), 0 6px 12px rgba(0,0,0,.06);
+
+  --gap-xl: 28px;
+  --gap-lg: 24px;
+  --gap-md: 16px;
+}
+
+*{ box-sizing: border-box; }
+html, body, #root { height: 100%; }
+body{
+  margin: 0;
+  font-family: 'Inter', system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+  background: var(--tone-sidebar); 
+  color: #222;
+}
